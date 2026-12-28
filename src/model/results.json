@@ -1,0 +1,110 @@
+[
+ {
+  "step": 300,
+  "temperature": 0,
+  "constrain": false,
+  "n": 300,
+  "valid": 298,
+  "correct": 14,
+  "pruningAuc": null
+ },
+ {
+  "step": 300,
+  "temperature": 0,
+  "constrain": true,
+  "n": 300,
+  "valid": 300,
+  "correct": 14,
+  "pruningAuc": 0.39135864135864135
+ },
+ {
+  "step": 300,
+  "temperature": 1,
+  "constrain": false,
+  "n": 300,
+  "valid": 238,
+  "correct": 1,
+  "pruningAuc": null
+ },
+ {
+  "step": 300,
+  "temperature": 1,
+  "constrain": true,
+  "n": 300,
+  "valid": 300,
+  "correct": 2,
+  "pruningAuc": 0.27181208053691275
+ },
+ {
+  "step": 500,
+  "temperature": 0,
+  "constrain": false,
+  "n": 300,
+  "valid": 300,
+  "correct": 230,
+  "pruningAuc": null
+ },
+ {
+  "step": 500,
+  "temperature": 0,
+  "constrain": true,
+  "n": 300,
+  "valid": 300,
+  "correct": 230,
+  "pruningAuc": 0.5337888198757764
+ },
+ {
+  "step": 500,
+  "temperature": 1,
+  "constrain": false,
+  "n": 300,
+  "valid": 276,
+  "correct": 132,
+  "pruningAuc": null
+ },
+ {
+  "step": 500,
+  "temperature": 1,
+  "constrain": true,
+  "n": 300,
+  "valid": 300,
+  "correct": 141,
+  "pruningAuc": 0.5430661492484053
+ },
+ {
+  "step": 4500,
+  "temperature": 0,
+  "constrain": false,
+  "n": 300,
+  "valid": 300,
+  "correct": 299,
+  "pruningAuc": null
+ },
+ {
+  "step": 4500,
+  "temperature": 0,
+  "constrain": true,
+  "n": 300,
+  "valid": 300,
+  "correct": 299,
+  "pruningAuc": 1
+ },
+ {
+  "step": 4500,
+  "temperature": 1,
+  "constrain": false,
+  "n": 300,
+  "valid": 300,
+  "correct": 297,
+  "pruningAuc": null
+ },
+ {
+  "step": 4500,
+  "temperature": 1,
+  "constrain": true,
+  "n": 300,
+  "valid": 300,
+  "correct": 297,
+  "pruningAuc": 0.7564534231200898
+ }
+]

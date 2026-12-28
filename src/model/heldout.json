@@ -1,0 +1,3002 @@
+[
+{
+"memo": "coaploack cafe annual licence 25.73 usd - internal",
+"target": {
+"vendor": "Coaploack Cafe",
+"category": "software",
+"amount": 25.73,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "paid dor cafe 168.93 euros for train ticket",
+"target": {
+"vendor": "Dor Cafe",
+"category": "travel",
+"amount": 168.93,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "foon labs ferry 213.19 euros",
+"target": {
+"vendor": "Foon Labs",
+"category": "travel",
+"amount": 213.19,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "paid Fothis Works 1628.46 usd for seat upgrade for the client",
+"target": {
+"vendor": "Fothis Works",
+"category": "software",
+"amount": 1628.46,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "GBP 2029.53 cables jair (client project)",
+"target": {
+"vendor": "Jair",
+"category": "supplies",
+"amount": 2029.53,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "annual licence USD 754.81 from Hick Works - bill to client",
+"target": {
+"vendor": "Hick Works",
+"category": "software",
+"amount": 754.81,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "ferry at bustoon supply, GBP 1320.50 - internal",
+"target": {
+"vendor": "Bustoon Supply",
+"category": "travel",
+"amount": 1320.5,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "whiteboard pens 17.29 dollars from grugrais cafe, rebill client",
+"target": {
+"vendor": "Grugrais Cafe",
+"category": "supplies",
+"amount": 17.29,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "paid Furn House GBP 7.14 for lunch, rebill client",
+"target": {
+"vendor": "Furn House",
+"category": "meals",
+"amount": 7.14,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "annual licence at clearn labs, $76.30, ours",
+"target": {
+"vendor": "Clearn Labs",
+"category": "software",
+"amount": 76.3,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "hotel stay at Clean, 277.55 pounds - internal",
+"target": {
+"vendor": "Clean",
+"category": "lodging",
+"amount": 277.55,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "ferry at larn house, EUR 1533.53",
+"target": {
+"vendor": "Larn House",
+"category": "travel",
+"amount": 1533.53,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "paid Poond House 88.28 eur for hotel stay, ours",
+"target": {
+"vendor": "Poond House",
+"category": "lodging",
+"amount": 88.28,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "paid Jaiwaim Lines 110.90 usd for team dinner, rebill client",
+"target": {
+"vendor": "Jaiwaim Lines",
+"category": "meals",
+"amount": 110.9,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "paid Thailack Works 10.70 gbp for annual licence, ours",
+"target": {
+"vendor": "Thailack Works",
+"category": "software",
+"amount": 10.7,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "paid Rast House 159.60 eur for taxi - internal",
+"target": {
+"vendor": "Rast House",
+"category": "travel",
+"amount": 159.6,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "Buck Cafe room booking GBP 1353.23",
+"target": {
+"vendor": "Buck Cafe",
+"category": "lodging",
+"amount": 1353.23,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "desk lamp at Send Supply, 27.61 usd - internal",
+"target": {
+"vendor": "Send Supply",
+"category": "supplies",
+"amount": 27.61,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "$1411.70 cables Nais House (client project)",
+"target": {
+"vendor": "Nais House",
+"category": "supplies",
+"amount": 1411.7,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "desk lamp at drestind cafe, 32.48 usd, ours",
+"target": {
+"vendor": "Drestind Cafe",
+"category": "supplies",
+"amount": 32.48,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "annual licence at thoam cafe, 43.90 dollars, ours",
+"target": {
+"vendor": "Thoam Cafe",
+"category": "software",
+"amount": 43.9,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "paid trux cafe 55.95 usd for taxi, rebill client",
+"target": {
+"vendor": "Trux Cafe",
+"category": "travel",
+"amount": 55.95,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "train ticket at Sait Cafe, 2290.79 eur",
+"target": {
+"vendor": "Sait Cafe",
+"category": "travel",
+"amount": 2290.79,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "working lunch at Test House, 26.90 pounds (client project)",
+"target": {
+"vendor": "Test House",
+"category": "meals",
+"amount": 26.9,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "EUR 70.83 lunch His Kitchen for the client",
+"target": {
+"vendor": "His Kitchen",
+"category": "meals",
+"amount": 70.83,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "two nights at Grair, EUR 929.03 (overhead)",
+"target": {
+"vendor": "Grair",
+"category": "lodging",
+"amount": 929.03,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "48.54 dollars seat upgrade Thujaim House, rebill client",
+"target": {
+"vendor": "Thujaim House",
+"category": "software",
+"amount": 48.54,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "cables at Gethail, 73.07 euros (overhead)",
+"target": {
+"vendor": "Gethail",
+"category": "supplies",
+"amount": 73.07,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "9.75 pounds seat upgrade Von Labs for the client",
+"target": {
+"vendor": "Von Labs",
+"category": "software",
+"amount": 9.75,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "19.57 pounds guesthouse Drajeat Supply for the client",
+"target": {
+"vendor": "Drajeat Supply",
+"category": "lodging",
+"amount": 19.57,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "28.41 dollars hotel stay plefes house, ours",
+"target": {
+"vendor": "Plefes House",
+"category": "lodging",
+"amount": 28.41,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "paid Shaidoas Supply 628.81 dollars for hotel",
+"target": {
+"vendor": "Shaidoas Supply",
+"category": "lodging",
+"amount": 628.81,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "Sewean House hotel 376.36 euros",
+"target": {
+"vendor": "Sewean House",
+"category": "lodging",
+"amount": 376.36,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "breakfast at mus, 1405.74 gbp",
+"target": {
+"vendor": "Mus",
+"category": "meals",
+"amount": 1405.74,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "paid Coahund Lines 2499.43 eur for catering (overhead)",
+"target": {
+"vendor": "Coahund Lines",
+"category": "meals",
+"amount": 2499.43,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "1842.81 usd annual licence steack",
+"target": {
+"vendor": "Steack",
+"category": "software",
+"amount": 1842.81,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "1983.50 gbp printer paper Bran Labs for the client",
+"target": {
+"vendor": "Bran Labs",
+"category": "supplies",
+"amount": 1983.5,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "$1198.59 working lunch Coan Cafe (client project)",
+"target": {
+"vendor": "Coan Cafe",
+"category": "meals",
+"amount": 1198.59,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "kaim hotel stay $65.31",
+"target": {
+"vendor": "Kaim",
+"category": "lodging",
+"amount": 65.31,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "hotel at track works, 16.61 eur for the client",
+"target": {
+"vendor": "Track Works",
+"category": "lodging",
+"amount": 16.61,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "team dinner at sigrorn supply, 90.37 dollars",
+"target": {
+"vendor": "Sigrorn Supply",
+"category": "meals",
+"amount": 90.37,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "jen supply team dinner 27.91 usd",
+"target": {
+"vendor": "Jen Supply",
+"category": "meals",
+"amount": 27.91,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "airport parking at Drer Works, EUR 1934.28, rebill client",
+"target": {
+"vendor": "Drer Works",
+"category": "travel",
+"amount": 1934.28,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "paid Ker Kitchen $592.71 for hotel",
+"target": {
+"vendor": "Ker Kitchen",
+"category": "lodging",
+"amount": 592.71,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "train ticket 1784.55 dollars from graick - bill to client",
+"target": {
+"vendor": "Graick",
+"category": "travel",
+"amount": 1784.55,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "78.20 euros two nights Plast, rebill client",
+"target": {
+"vendor": "Plast",
+"category": "lodging",
+"amount": 78.2,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "paid gack works 287.60 dollars for ferry",
+"target": {
+"vendor": "Gack Works",
+"category": "travel",
+"amount": 287.6,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "Met Labs cables 866.33 gbp",
+"target": {
+"vendor": "Met Labs",
+"category": "supplies",
+"amount": 866.33,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "paid Hoajis Cafe $160.82 for printer paper - bill to client",
+"target": {
+"vendor": "Hoajis Cafe",
+"category": "supplies",
+"amount": 160.82,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "paid Cool Cafe GBP 1931.28 for lunch (client project)",
+"target": {
+"vendor": "Cool Cafe",
+"category": "meals",
+"amount": 1931.28,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "paid Plast USD 1401.89 for taxi",
+"target": {
+"vendor": "Plast",
+"category": "travel",
+"amount": 1401.89,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "paid Neaplair House 944.55 dollars for api credits (overhead)",
+"target": {
+"vendor": "Neaplair House",
+"category": "software",
+"amount": 944.55,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "paid gijeat 2204.64 usd for api credits, rebill client",
+"target": {
+"vendor": "Gijeat",
+"category": "software",
+"amount": 2204.64,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "paid Koat Cafe 603.33 eur for subscription (client project)",
+"target": {
+"vendor": "Koat Cafe",
+"category": "software",
+"amount": 603.33,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "$330.06 api credits Mand House for the client",
+"target": {
+"vendor": "Mand House",
+"category": "software",
+"amount": 330.06,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "annual licence 2073.49 usd from claim labs, rebill client",
+"target": {
+"vendor": "Claim Labs",
+"category": "software",
+"amount": 2073.49,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "paid Brax Labs USD 337.49 for hotel, rebill client",
+"target": {
+"vendor": "Brax Labs",
+"category": "lodging",
+"amount": 337.49,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "Faigil Cafe lunch USD 14.36 for the client",
+"target": {
+"vendor": "Faigil Cafe",
+"category": "meals",
+"amount": 14.36,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "paid Jit Supply GBP 2278.86 for desk lamp - bill to client",
+"target": {
+"vendor": "Jit Supply",
+"category": "supplies",
+"amount": 2278.86,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "flight $75.43 from Joorn Inn, rebill client",
+"target": {
+"vendor": "Joorn Inn",
+"category": "travel",
+"amount": 75.43,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "api credits at Cleat, 710.76 euros",
+"target": {
+"vendor": "Cleat",
+"category": "software",
+"amount": 710.76,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "69.98 pounds guesthouse roand inn",
+"target": {
+"vendor": "Roand Inn",
+"category": "lodging",
+"amount": 69.98,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "printer paper 824.08 pounds from Greapoas, ours",
+"target": {
+"vendor": "Greapoas",
+"category": "supplies",
+"amount": 824.08,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "paid gigraix kitchen 1046.25 gbp for api credits, rebill client",
+"target": {
+"vendor": "Gigraix Kitchen",
+"category": "software",
+"amount": 1046.25,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "annual licence at Brit Labs, 42.29 gbp, rebill client",
+"target": {
+"vendor": "Brit Labs",
+"category": "software",
+"amount": 42.29,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "Loal notebooks GBP 85.42 (client project)",
+"target": {
+"vendor": "Loal",
+"category": "supplies",
+"amount": 85.42,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "catering $8.56 from Wist Lines (client project)",
+"target": {
+"vendor": "Wist Lines",
+"category": "meals",
+"amount": 8.56,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "$55.13 annual licence Dreal House (overhead)",
+"target": {
+"vendor": "Dreal House",
+"category": "software",
+"amount": 55.13,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "USD 28.82 desk lamp drond works - internal",
+"target": {
+"vendor": "Drond Works",
+"category": "supplies",
+"amount": 28.82,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "386.50 euros catering nul house, ours",
+"target": {
+"vendor": "Nul House",
+"category": "meals",
+"amount": 386.5,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "taxi at gex works, 195.39 dollars",
+"target": {
+"vendor": "Gex Works",
+"category": "travel",
+"amount": 195.39,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "paid max labs $1129.32 for airport parking - bill to client",
+"target": {
+"vendor": "Max Labs",
+"category": "travel",
+"amount": 1129.32,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "lunch at Brus Cafe, EUR 6.97 (client project)",
+"target": {
+"vendor": "Brus Cafe",
+"category": "meals",
+"amount": 6.97,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "printer paper GBP 1206.76 from Shunait Cafe (client project)",
+"target": {
+"vendor": "Shunait Cafe",
+"category": "supplies",
+"amount": 1206.76,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "1638.23 eur taxi Pear Supply (overhead)",
+"target": {
+"vendor": "Pear Supply",
+"category": "travel",
+"amount": 1638.23,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "EUR 2118.82 flight Ner for the client",
+"target": {
+"vendor": "Ner",
+"category": "travel",
+"amount": 2118.82,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "1729.72 eur hotel stay Vool - internal",
+"target": {
+"vendor": "Vool",
+"category": "lodging",
+"amount": 1729.72,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "USD 19.96 team dinner Put House - bill to client",
+"target": {
+"vendor": "Put House",
+"category": "meals",
+"amount": 19.96,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "paid sudin $54.79 for car hire (client project)",
+"target": {
+"vendor": "Sudin",
+"category": "travel",
+"amount": 54.79,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "seat upgrade 417.54 dollars from Kom Lines",
+"target": {
+"vendor": "Kom Lines",
+"category": "software",
+"amount": 417.54,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "Pock Labs notebooks USD 62.90 for the client",
+"target": {
+"vendor": "Pock Labs",
+"category": "supplies",
+"amount": 62.9,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "annual licence at Rol Cafe, 2111.28 dollars for the client",
+"target": {
+"vendor": "Rol Cafe",
+"category": "software",
+"amount": 2111.28,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "car hire at Plean Lines, 219.12 eur, ours",
+"target": {
+"vendor": "Plean Lines",
+"category": "travel",
+"amount": 219.12,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "33.64 eur printer paper Plorn",
+"target": {
+"vendor": "Plorn",
+"category": "supplies",
+"amount": 33.64,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "Waigas Lines lunch 2136.38 dollars for the client",
+"target": {
+"vendor": "Waigas Lines",
+"category": "meals",
+"amount": 2136.38,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "two nights at Mait Cafe, USD 53.58",
+"target": {
+"vendor": "Mait Cafe",
+"category": "lodging",
+"amount": 53.58,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "Treax Works train ticket 2283.50 pounds",
+"target": {
+"vendor": "Treax Works",
+"category": "travel",
+"amount": 2283.5,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "EUR 89.21 api credits Toor Cafe for the client",
+"target": {
+"vendor": "Toor Cafe",
+"category": "software",
+"amount": 89.21,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "GBP 13.68 annual licence Hoom Kitchen, rebill client",
+"target": {
+"vendor": "Hoom Kitchen",
+"category": "software",
+"amount": 13.68,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "Clubir Works desk lamp USD 2375.78, rebill client",
+"target": {
+"vendor": "Clubir Works",
+"category": "supplies",
+"amount": 2375.78,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "pagan house lunch USD 19.19, rebill client",
+"target": {
+"vendor": "Pagan House",
+"category": "meals",
+"amount": 19.19,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "dugand inn flight 67.88 gbp, ours",
+"target": {
+"vendor": "Dugand Inn",
+"category": "travel",
+"amount": 67.88,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "printer paper at Woat, GBP 1671.42",
+"target": {
+"vendor": "Woat",
+"category": "supplies",
+"amount": 1671.42,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "2181.58 eur desk lamp Shoar Inn",
+"target": {
+"vendor": "Shoar Inn",
+"category": "supplies",
+"amount": 2181.58,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "notebooks USD 44.18 from Joal Lines",
+"target": {
+"vendor": "Joal Lines",
+"category": "supplies",
+"amount": 44.18,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "room booking at Hais House, $97.13",
+"target": {
+"vendor": "Hais House",
+"category": "lodging",
+"amount": 97.13,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "50.37 gbp hosting Hairoorn Inn (overhead)",
+"target": {
+"vendor": "Hairoorn Inn",
+"category": "software",
+"amount": 50.37,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "paid Groom Lines EUR 78.20 for subscription (client project)",
+"target": {
+"vendor": "Groom Lines",
+"category": "software",
+"amount": 78.2,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "USD 45.53 hosting fem house (client project)",
+"target": {
+"vendor": "Fem House",
+"category": "software",
+"amount": 45.53,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "api credits at Greas House, 98.55 dollars",
+"target": {
+"vendor": "Greas House",
+"category": "software",
+"amount": 98.55,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "EUR 22.25 taxi Raick Cafe (overhead)",
+"target": {
+"vendor": "Raick Cafe",
+"category": "travel",
+"amount": 22.25,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "Daist House subscription EUR 1308.39 - bill to client",
+"target": {
+"vendor": "Daist House",
+"category": "software",
+"amount": 1308.39,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "EUR 20.59 desk lamp troond supply - bill to client",
+"target": {
+"vendor": "Troond Supply",
+"category": "supplies",
+"amount": 20.59,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "EUR 46.12 room booking Tet Inn - bill to client",
+"target": {
+"vendor": "Tet Inn",
+"category": "lodging",
+"amount": 46.12,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "notebooks at tirn house, 90.70 usd - bill to client",
+"target": {
+"vendor": "Tirn House",
+"category": "supplies",
+"amount": 90.7,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "28.68 dollars car hire Grock Labs - bill to client",
+"target": {
+"vendor": "Grock Labs",
+"category": "travel",
+"amount": 28.68,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "Treafix Lines hotel stay 2336.96 dollars, ours",
+"target": {
+"vendor": "Treafix Lines",
+"category": "lodging",
+"amount": 2336.96,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "airport parking at Dribeand House, 38.52 usd (client project)",
+"target": {
+"vendor": "Dribeand House",
+"category": "travel",
+"amount": 38.52,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "617.97 eur car hire Gribeat Supply - bill to client",
+"target": {
+"vendor": "Gribeat Supply",
+"category": "travel",
+"amount": 617.97,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "paid droorn works 47.59 usd for subscription - internal",
+"target": {
+"vendor": "Droorn Works",
+"category": "software",
+"amount": 47.59,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "working lunch at Boabrar Inn, 705.09 pounds - bill to client",
+"target": {
+"vendor": "Boabrar Inn",
+"category": "meals",
+"amount": 705.09,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "Shes flight 31.24 eur (overhead)",
+"target": {
+"vendor": "Shes",
+"category": "travel",
+"amount": 31.24,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "coffee at Grevoost, 66.42 dollars, rebill client",
+"target": {
+"vendor": "Grevoost",
+"category": "meals",
+"amount": 66.42,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "$91.20 guesthouse guthoar supply",
+"target": {
+"vendor": "Guthoar Supply",
+"category": "lodging",
+"amount": 91.2,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "voot labs ferry 12.65 gbp, rebill client",
+"target": {
+"vendor": "Voot Labs",
+"category": "travel",
+"amount": 12.65,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "EUR 910.15 working lunch gorn works (client project)",
+"target": {
+"vendor": "Gorn Works",
+"category": "meals",
+"amount": 910.15,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "paid Nest Kitchen USD 8.26 for annual licence, ours",
+"target": {
+"vendor": "Nest Kitchen",
+"category": "software",
+"amount": 8.26,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "two nights at Dreapen Inn, 37.60 dollars, ours",
+"target": {
+"vendor": "Dreapen Inn",
+"category": "lodging",
+"amount": 37.6,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "airport parking at Leastoor Works, 91.81 usd, ours",
+"target": {
+"vendor": "Leastoor Works",
+"category": "travel",
+"amount": 91.81,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "Gon Labs taxi 1738.16 eur",
+"target": {
+"vendor": "Gon Labs",
+"category": "travel",
+"amount": 1738.16,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "hotel stay at toon cafe, USD 1817.49",
+"target": {
+"vendor": "Toon Cafe",
+"category": "lodging",
+"amount": 1817.49,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "paid plut cafe 61.64 usd for printer paper",
+"target": {
+"vendor": "Plut Cafe",
+"category": "supplies",
+"amount": 61.64,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "hosting at Poon Supply, 57.74 dollars - bill to client",
+"target": {
+"vendor": "Poon Supply",
+"category": "software",
+"amount": 57.74,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "Beagand Works printer paper 95.33 pounds",
+"target": {
+"vendor": "Beagand Works",
+"category": "supplies",
+"amount": 95.33,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "breakfast $59.40 from Bist Inn - internal",
+"target": {
+"vendor": "Bist Inn",
+"category": "meals",
+"amount": 59.4,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "coffee GBP 19.15 from Goas Labs, rebill client",
+"target": {
+"vendor": "Goas Labs",
+"category": "meals",
+"amount": 19.15,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "46.79 gbp notebooks Kais Lines for the client",
+"target": {
+"vendor": "Kais Lines",
+"category": "supplies",
+"amount": 46.79,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "Thol House desk lamp 56.00 euros, rebill client",
+"target": {
+"vendor": "Thol House",
+"category": "supplies",
+"amount": 56.0,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "paid Tond Kitchen 2004.96 usd for api credits - bill to client",
+"target": {
+"vendor": "Tond Kitchen",
+"category": "software",
+"amount": 2004.96,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "Gahal Supply working lunch 1848.43 eur for the client",
+"target": {
+"vendor": "Gahal Supply",
+"category": "meals",
+"amount": 1848.43,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "paid Rul Works 50.77 usd for hosting",
+"target": {
+"vendor": "Rul Works",
+"category": "software",
+"amount": 50.77,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "coffee 95.51 gbp from jobril labs for the client",
+"target": {
+"vendor": "Jobril Labs",
+"category": "meals",
+"amount": 95.51,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "taxi USD 206.44 from Nebrack Supply",
+"target": {
+"vendor": "Nebrack Supply",
+"category": "travel",
+"amount": 206.44,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "USD 2450.31 two nights Jucoox Supply for the client",
+"target": {
+"vendor": "Jucoox Supply",
+"category": "lodging",
+"amount": 2450.31,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "93.94 pounds taxi voas works for the client",
+"target": {
+"vendor": "Voas Works",
+"category": "travel",
+"amount": 93.94,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "682.26 dollars room booking Der Works",
+"target": {
+"vendor": "Der Works",
+"category": "lodging",
+"amount": 682.26,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "Coojet lunch 1814.49 dollars (client project)",
+"target": {
+"vendor": "Coojet",
+"category": "meals",
+"amount": 1814.49,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "paid haix works 18.90 usd for catering, ours",
+"target": {
+"vendor": "Haix Works",
+"category": "meals",
+"amount": 18.9,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "breakfast 1904.75 dollars from Bal Supply for the client",
+"target": {
+"vendor": "Bal Supply",
+"category": "meals",
+"amount": 1904.75,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "EUR 94.84 hotel pocind works",
+"target": {
+"vendor": "Pocind Works",
+"category": "lodging",
+"amount": 94.84,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "catering at Maick Cafe, 62.07 pounds, ours",
+"target": {
+"vendor": "Maick Cafe",
+"category": "meals",
+"amount": 62.07,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "subscription at This Kitchen, GBP 58.26, rebill client",
+"target": {
+"vendor": "This Kitchen",
+"category": "software",
+"amount": 58.26,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "room booking 93.32 usd from Ris Lines (overhead)",
+"target": {
+"vendor": "Ris Lines",
+"category": "lodging",
+"amount": 93.32,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "Brux Lines hosting $65.52 - bill to client",
+"target": {
+"vendor": "Brux Lines",
+"category": "software",
+"amount": 65.52,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "Cal Supply api credits $405.33",
+"target": {
+"vendor": "Cal Supply",
+"category": "software",
+"amount": 405.33,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "EUR 150.24 annual licence Thoand Lines, ours",
+"target": {
+"vendor": "Thoand Lines",
+"category": "software",
+"amount": 150.24,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "paid Fel 60.83 euros for hosting - bill to client",
+"target": {
+"vendor": "Fel",
+"category": "software",
+"amount": 60.83,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "42.04 gbp working lunch pas works, rebill client",
+"target": {
+"vendor": "Pas Works",
+"category": "meals",
+"amount": 42.04,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "hosting GBP 688.69 from Mom Lines",
+"target": {
+"vendor": "Mom Lines",
+"category": "software",
+"amount": 688.69,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "desk lamp at Caind, 864.53 pounds - bill to client",
+"target": {
+"vendor": "Caind",
+"category": "supplies",
+"amount": 864.53,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "Poal Kitchen annual licence 1028.14 eur, ours",
+"target": {
+"vendor": "Poal Kitchen",
+"category": "software",
+"amount": 1028.14,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "subscription at Goat House, EUR 8.67",
+"target": {
+"vendor": "Goat House",
+"category": "software",
+"amount": 8.67,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "team dinner 49.86 dollars from danear inn",
+"target": {
+"vendor": "Danear Inn",
+"category": "meals",
+"amount": 49.86,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "cables USD 86.72 from Pleat House (overhead)",
+"target": {
+"vendor": "Pleat House",
+"category": "supplies",
+"amount": 86.72,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "cool inn hosting 4.30 usd",
+"target": {
+"vendor": "Cool Inn",
+"category": "software",
+"amount": 4.3,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "api credits 1674.31 gbp from Koarn Labs, ours",
+"target": {
+"vendor": "Koarn Labs",
+"category": "software",
+"amount": 1674.31,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "2.98 gbp room booking Foon (overhead)",
+"target": {
+"vendor": "Foon",
+"category": "lodging",
+"amount": 2.98,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "two nights at hostas works, 1191.64 gbp (client project)",
+"target": {
+"vendor": "Hostas Works",
+"category": "lodging",
+"amount": 1191.64,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "paid Taiwool 72.70 usd for printer paper",
+"target": {
+"vendor": "Taiwool",
+"category": "supplies",
+"amount": 72.7,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "Wofus House seat upgrade 21.36 dollars",
+"target": {
+"vendor": "Wofus House",
+"category": "software",
+"amount": 21.36,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "24.34 dollars two nights Koot Cafe (overhead)",
+"target": {
+"vendor": "Koot Cafe",
+"category": "lodging",
+"amount": 24.34,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "paid Grend 802.25 dollars for seat upgrade (overhead)",
+"target": {
+"vendor": "Grend",
+"category": "software",
+"amount": 802.25,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "Claick Kitchen subscription 41.12 dollars",
+"target": {
+"vendor": "Claick Kitchen",
+"category": "software",
+"amount": 41.12,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "paid joack supply USD 74.68 for working lunch",
+"target": {
+"vendor": "Joack Supply",
+"category": "meals",
+"amount": 74.68,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "paid Morn EUR 42.59 for subscription for the client",
+"target": {
+"vendor": "Morn",
+"category": "software",
+"amount": 42.59,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "paid gream 72.97 eur for printer paper",
+"target": {
+"vendor": "Gream",
+"category": "supplies",
+"amount": 72.97,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "cables 48.73 dollars from Bond Kitchen, rebill client",
+"target": {
+"vendor": "Bond Kitchen",
+"category": "supplies",
+"amount": 48.73,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "hotel 1616.32 gbp from Stooshond Lines - internal",
+"target": {
+"vendor": "Stooshond Lines",
+"category": "lodging",
+"amount": 1616.32,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "room booking $73.26 from Shopist Labs for the client",
+"target": {
+"vendor": "Shopist Labs",
+"category": "lodging",
+"amount": 73.26,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "coffee at Stast House, 30.14 dollars - internal",
+"target": {
+"vendor": "Stast House",
+"category": "meals",
+"amount": 30.14,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "desk lamp USD 1955.93 from Broobrarn Kitchen",
+"target": {
+"vendor": "Broobrarn Kitchen",
+"category": "supplies",
+"amount": 1955.93,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "hosting at feafor cafe, USD 1171.42 (client project)",
+"target": {
+"vendor": "Feafor Cafe",
+"category": "software",
+"amount": 1171.42,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "annual licence 77.43 usd from Treax (client project)",
+"target": {
+"vendor": "Treax",
+"category": "software",
+"amount": 77.43,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "Dir train ticket USD 1009.74, rebill client",
+"target": {
+"vendor": "Dir",
+"category": "travel",
+"amount": 1009.74,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "paid Shiplux Kitchen 908.55 usd for annual licence",
+"target": {
+"vendor": "Shiplux Kitchen",
+"category": "software",
+"amount": 908.55,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "two nights USD 44.58 from Lem Supply, ours",
+"target": {
+"vendor": "Lem Supply",
+"category": "lodging",
+"amount": 44.58,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "paid Pol Inn 492.22 pounds for api credits",
+"target": {
+"vendor": "Pol Inn",
+"category": "software",
+"amount": 492.22,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "cam supply catering 23.00 usd, ours",
+"target": {
+"vendor": "Cam Supply",
+"category": "meals",
+"amount": 23.0,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "subscription at Kast Inn, 988.91 euros - internal",
+"target": {
+"vendor": "Kast Inn",
+"category": "software",
+"amount": 988.91,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "paid Thir Labs 31.41 eur for team dinner (client project)",
+"target": {
+"vendor": "Thir Labs",
+"category": "meals",
+"amount": 31.41,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "1175.84 dollars guesthouse Trur",
+"target": {
+"vendor": "Trur",
+"category": "lodging",
+"amount": 1175.84,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "1337.29 gbp seat upgrade Brast (client project)",
+"target": {
+"vendor": "Brast",
+"category": "software",
+"amount": 1337.29,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "hosting at Poovoom Works, 661.08 eur",
+"target": {
+"vendor": "Poovoom Works",
+"category": "software",
+"amount": 661.08,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "EUR 1054.21 working lunch boam supply, rebill client",
+"target": {
+"vendor": "Boam Supply",
+"category": "meals",
+"amount": 1054.21,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "29.32 usd subscription Ploarn Lines (overhead)",
+"target": {
+"vendor": "Ploarn Lines",
+"category": "software",
+"amount": 29.32,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "$13.60 hosting woal cafe (client project)",
+"target": {
+"vendor": "Woal Cafe",
+"category": "software",
+"amount": 13.6,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "printer paper 366.07 pounds from Beadram Kitchen for the client",
+"target": {
+"vendor": "Beadram Kitchen",
+"category": "supplies",
+"amount": 366.07,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "whiteboard pens 30.56 pounds from pul (client project)",
+"target": {
+"vendor": "Pul",
+"category": "supplies",
+"amount": 30.56,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "subscription 1334.02 dollars from Vainail Kitchen (client project)",
+"target": {
+"vendor": "Vainail Kitchen",
+"category": "software",
+"amount": 1334.02,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "hotel stay 473.61 usd from boagas supply, ours",
+"target": {
+"vendor": "Boagas Supply",
+"category": "lodging",
+"amount": 473.61,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "1986.80 usd two nights Stox Labs for the client",
+"target": {
+"vendor": "Stox Labs",
+"category": "lodging",
+"amount": 1986.8,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "hosting 44.07 euros from coast supply, rebill client",
+"target": {
+"vendor": "Coast Supply",
+"category": "software",
+"amount": 44.07,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "GBP 1774.81 flight Cishaind Kitchen",
+"target": {
+"vendor": "Cishaind Kitchen",
+"category": "travel",
+"amount": 1774.81,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "room booking 2454.89 usd from Hiwund Works",
+"target": {
+"vendor": "Hiwund Works",
+"category": "lodging",
+"amount": 2454.89,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "paid Don Labs USD 76.57 for desk lamp - internal",
+"target": {
+"vendor": "Don Labs",
+"category": "supplies",
+"amount": 76.57,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "paid Nodend House EUR 25.27 for room booking - bill to client",
+"target": {
+"vendor": "Nodend House",
+"category": "lodging",
+"amount": 25.27,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "guesthouse 1320.11 usd from nox supply",
+"target": {
+"vendor": "Nox Supply",
+"category": "lodging",
+"amount": 1320.11,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "Caifoar taxi EUR 1251.07 (overhead)",
+"target": {
+"vendor": "Caifoar",
+"category": "travel",
+"amount": 1251.07,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "hosting EUR 99.86 from nutheal inn, rebill client",
+"target": {
+"vendor": "Nutheal Inn",
+"category": "software",
+"amount": 99.86,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "paid Hoar EUR 1824.59 for hotel, ours",
+"target": {
+"vendor": "Hoar",
+"category": "lodging",
+"amount": 1824.59,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "whiteboard pens at Shain Supply, 543.17 eur - internal",
+"target": {
+"vendor": "Shain Supply",
+"category": "supplies",
+"amount": 543.17,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "USD 1955.47 api credits Bain (client project)",
+"target": {
+"vendor": "Bain",
+"category": "software",
+"amount": 1955.47,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "paid soox inn USD 57.62 for desk lamp",
+"target": {
+"vendor": "Soox Inn",
+"category": "supplies",
+"amount": 57.62,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "paid thafern inn 82.19 gbp for team dinner - internal",
+"target": {
+"vendor": "Thafern Inn",
+"category": "meals",
+"amount": 82.19,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "paid droan labs 2352.02 euros for team dinner - internal",
+"target": {
+"vendor": "Droan Labs",
+"category": "meals",
+"amount": 2352.02,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "airport parking GBP 286.00 from Cim",
+"target": {
+"vendor": "Cim",
+"category": "travel",
+"amount": 286.0,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "mund house lunch EUR 44.84 (overhead)",
+"target": {
+"vendor": "Mund House",
+"category": "meals",
+"amount": 44.84,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "whiteboard pens at Nin Cafe, $1572.10 for the client",
+"target": {
+"vendor": "Nin Cafe",
+"category": "supplies",
+"amount": 1572.1,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "Bit Supply team dinner $13.51 - internal",
+"target": {
+"vendor": "Bit Supply",
+"category": "meals",
+"amount": 13.51,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "subscription at groas, 42.59 usd (overhead)",
+"target": {
+"vendor": "Groas",
+"category": "software",
+"amount": 42.59,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "seat upgrade at shihol house, 2089.63 dollars, rebill client",
+"target": {
+"vendor": "Shihol House",
+"category": "software",
+"amount": 2089.63,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "lunch at Trux Inn, 2422.94 dollars - bill to client",
+"target": {
+"vendor": "Trux Inn",
+"category": "meals",
+"amount": 2422.94,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "fobam house team dinner EUR 60.50, ours",
+"target": {
+"vendor": "Fobam House",
+"category": "meals",
+"amount": 60.5,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "train ticket 1699.82 eur from Brex Inn - internal",
+"target": {
+"vendor": "Brex Inn",
+"category": "travel",
+"amount": 1699.82,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "room booking 7.24 pounds from peack kitchen, rebill client",
+"target": {
+"vendor": "Peack Kitchen",
+"category": "lodging",
+"amount": 7.24,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "annual licence at Hur Inn, USD 1913.53, rebill client",
+"target": {
+"vendor": "Hur Inn",
+"category": "software",
+"amount": 1913.53,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "fot kitchen room booking EUR 2290.74 - bill to client",
+"target": {
+"vendor": "Fot Kitchen",
+"category": "lodging",
+"amount": 2290.74,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "Gaick printer paper USD 2116.07 - bill to client",
+"target": {
+"vendor": "Gaick",
+"category": "supplies",
+"amount": 2116.07,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "car hire 7.76 gbp from Tibem Works",
+"target": {
+"vendor": "Tibem Works",
+"category": "travel",
+"amount": 7.76,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "paid stost cafe 67.60 pounds for catering (client project)",
+"target": {
+"vendor": "Stost Cafe",
+"category": "meals",
+"amount": 67.6,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "working lunch 26.71 usd from heanoon supply (client project)",
+"target": {
+"vendor": "Heanoon Supply",
+"category": "meals",
+"amount": 26.71,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "train ticket $71.42 from Kucleck Supply - internal",
+"target": {
+"vendor": "Kucleck Supply",
+"category": "travel",
+"amount": 71.42,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "Plail hosting 70.58 dollars for the client",
+"target": {
+"vendor": "Plail",
+"category": "software",
+"amount": 70.58,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "Fot Inn annual licence 15.84 usd (client project)",
+"target": {
+"vendor": "Fot Inn",
+"category": "software",
+"amount": 15.84,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "breakfast $61.74 from Clox Inn (client project)",
+"target": {
+"vendor": "Clox Inn",
+"category": "meals",
+"amount": 61.74,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "paid Groovoost Kitchen $34.01 for guesthouse (client project)",
+"target": {
+"vendor": "Groovoost Kitchen",
+"category": "lodging",
+"amount": 34.01,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "47.31 gbp printer paper Soot Works (client project)",
+"target": {
+"vendor": "Soot Works",
+"category": "supplies",
+"amount": 47.31,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "guesthouse at loolear works, 47.66 usd, ours",
+"target": {
+"vendor": "Loolear Works",
+"category": "lodging",
+"amount": 47.66,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "hotel at Steat Lines, USD 1883.91 (overhead)",
+"target": {
+"vendor": "Steat Lines",
+"category": "lodging",
+"amount": 1883.91,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "Bran room booking 1728.55 usd (overhead)",
+"target": {
+"vendor": "Bran",
+"category": "lodging",
+"amount": 1728.55,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "paid Near Works 1186.30 euros for guesthouse for the client",
+"target": {
+"vendor": "Near Works",
+"category": "lodging",
+"amount": 1186.3,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "kox kitchen desk lamp 6.72 eur - internal",
+"target": {
+"vendor": "Kox Kitchen",
+"category": "supplies",
+"amount": 6.72,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "whiteboard pens $616.46 from Toot Kitchen - bill to client",
+"target": {
+"vendor": "Toot Kitchen",
+"category": "supplies",
+"amount": 616.46,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "USD 17.45 annual licence Paix for the client",
+"target": {
+"vendor": "Paix",
+"category": "software",
+"amount": 17.45,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "1915.98 pounds two nights Lack Labs for the client",
+"target": {
+"vendor": "Lack Labs",
+"category": "lodging",
+"amount": 1915.98,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "Hifit Labs hotel stay $1838.45 for the client",
+"target": {
+"vendor": "Hifit Labs",
+"category": "lodging",
+"amount": 1838.45,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "paid Woopot Kitchen 2058.01 euros for api credits - bill to client",
+"target": {
+"vendor": "Woopot Kitchen",
+"category": "software",
+"amount": 2058.01,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "wail inn annual licence 1771.65 dollars, rebill client",
+"target": {
+"vendor": "Wail Inn",
+"category": "software",
+"amount": 1771.65,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "GBP 78.11 subscription Horn Kitchen",
+"target": {
+"vendor": "Horn Kitchen",
+"category": "software",
+"amount": 78.11,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "desk lamp at Woack House, 1768.96 gbp, ours",
+"target": {
+"vendor": "Woack House",
+"category": "supplies",
+"amount": 1768.96,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "hosting at Fex Works, 1061.50 pounds for the client",
+"target": {
+"vendor": "Fex Works",
+"category": "software",
+"amount": 1061.5,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "paid Hick Cafe EUR 1756.26 for subscription for the client",
+"target": {
+"vendor": "Hick Cafe",
+"category": "software",
+"amount": 1756.26,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "airport parking at Theclack Works, EUR 2186.25 - internal",
+"target": {
+"vendor": "Theclack Works",
+"category": "travel",
+"amount": 2186.25,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "75.39 gbp coffee Ceand Lines (overhead)",
+"target": {
+"vendor": "Ceand Lines",
+"category": "meals",
+"amount": 75.39,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "whiteboard pens 52.23 usd from faim kitchen, ours",
+"target": {
+"vendor": "Faim Kitchen",
+"category": "supplies",
+"amount": 52.23,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "Clearn Works api credits $594.64",
+"target": {
+"vendor": "Clearn Works",
+"category": "software",
+"amount": 594.64,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "two nights at grear house, EUR 517.06 (overhead)",
+"target": {
+"vendor": "Grear House",
+"category": "lodging",
+"amount": 517.06,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "957.47 dollars room booking broom supply, rebill client",
+"target": {
+"vendor": "Broom Supply",
+"category": "lodging",
+"amount": 957.47,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "hosting at Thaimoock, USD 14.90 (overhead)",
+"target": {
+"vendor": "Thaimoock",
+"category": "software",
+"amount": 14.9,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "2267.89 eur flight Voroas House - internal",
+"target": {
+"vendor": "Voroas House",
+"category": "travel",
+"amount": 2267.89,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "paid Cail Labs 2320.12 pounds for car hire",
+"target": {
+"vendor": "Cail Labs",
+"category": "travel",
+"amount": 2320.12,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "Jas Supply coffee EUR 925.15",
+"target": {
+"vendor": "Jas Supply",
+"category": "meals",
+"amount": 925.15,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "min labs whiteboard pens 2089.55 pounds for the client",
+"target": {
+"vendor": "Min Labs",
+"category": "supplies",
+"amount": 2089.55,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "paid nadex lines $32.50 for working lunch",
+"target": {
+"vendor": "Nadex Lines",
+"category": "meals",
+"amount": 32.5,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "team dinner at Thax Kitchen, EUR 11.29 (overhead)",
+"target": {
+"vendor": "Thax Kitchen",
+"category": "meals",
+"amount": 11.29,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "37.10 gbp notebooks Draiveas Works - internal",
+"target": {
+"vendor": "Draiveas Works",
+"category": "supplies",
+"amount": 37.1,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "ferry 798.14 dollars from Megeal Supply for the client",
+"target": {
+"vendor": "Megeal Supply",
+"category": "travel",
+"amount": 798.14,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "pix kitchen flight 2098.35 usd",
+"target": {
+"vendor": "Pix Kitchen",
+"category": "travel",
+"amount": 2098.35,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "car hire at Test Lines, 80.46 dollars",
+"target": {
+"vendor": "Test Lines",
+"category": "travel",
+"amount": 80.46,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "Mihox whiteboard pens 1839.21 euros",
+"target": {
+"vendor": "Mihox",
+"category": "supplies",
+"amount": 1839.21,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "Saiplax Cafe printer paper 61.32 euros (overhead)",
+"target": {
+"vendor": "Saiplax Cafe",
+"category": "supplies",
+"amount": 61.32,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "paid Wust Inn GBP 46.27 for annual licence (client project)",
+"target": {
+"vendor": "Wust Inn",
+"category": "software",
+"amount": 46.27,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "guesthouse 2080.66 dollars from Pejust Labs",
+"target": {
+"vendor": "Pejust Labs",
+"category": "lodging",
+"amount": 2080.66,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "airport parking 63.41 dollars from Door Inn, rebill client",
+"target": {
+"vendor": "Door Inn",
+"category": "travel",
+"amount": 63.41,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "paid trorn inn 19.10 usd for desk lamp, rebill client",
+"target": {
+"vendor": "Trorn Inn",
+"category": "supplies",
+"amount": 19.1,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "notebooks 26.67 gbp from Broom Inn (client project)",
+"target": {
+"vendor": "Broom Inn",
+"category": "supplies",
+"amount": 26.67,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "GBP 37.31 flight brex house",
+"target": {
+"vendor": "Brex House",
+"category": "travel",
+"amount": 37.31,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "api credits USD 50.25 from burn house - internal",
+"target": {
+"vendor": "Burn House",
+"category": "software",
+"amount": 50.25,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "GBP 1059.29 taxi sest works (overhead)",
+"target": {
+"vendor": "Sest Works",
+"category": "travel",
+"amount": 1059.29,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "working lunch 82.78 pounds from Codait Kitchen (client project)",
+"target": {
+"vendor": "Codait Kitchen",
+"category": "meals",
+"amount": 82.78,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "paid Musheack Labs 1688.83 gbp for train ticket - bill to client",
+"target": {
+"vendor": "Musheack Labs",
+"category": "travel",
+"amount": 1688.83,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "paid joan kitchen 652.74 usd for subscription - internal",
+"target": {
+"vendor": "Joan Kitchen",
+"category": "software",
+"amount": 652.74,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "room booking 2150.35 pounds from fex house - internal",
+"target": {
+"vendor": "Fex House",
+"category": "lodging",
+"amount": 2150.35,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "truck whiteboard pens 1665.77 dollars (client project)",
+"target": {
+"vendor": "Truck",
+"category": "supplies",
+"amount": 1665.77,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "ferry at Reasit Inn, 72.65 eur (overhead)",
+"target": {
+"vendor": "Reasit Inn",
+"category": "travel",
+"amount": 72.65,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "Wun Supply room booking USD 1001.08",
+"target": {
+"vendor": "Wun Supply",
+"category": "lodging",
+"amount": 1001.08,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "seat upgrade at moar lines, 83.20 eur, rebill client",
+"target": {
+"vendor": "Moar Lines",
+"category": "software",
+"amount": 83.2,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "api credits 521.43 usd from Dreavim - bill to client",
+"target": {
+"vendor": "Dreavim",
+"category": "software",
+"amount": 521.43,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "13.05 dollars lunch Medroack Cafe, rebill client",
+"target": {
+"vendor": "Medroack Cafe",
+"category": "meals",
+"amount": 13.05,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "$262.87 catering nocir supply (overhead)",
+"target": {
+"vendor": "Nocir Supply",
+"category": "meals",
+"amount": 262.87,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "992.75 eur breakfast Kes Kitchen (client project)",
+"target": {
+"vendor": "Kes Kitchen",
+"category": "meals",
+"amount": 992.75,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "airport parking at Stidrais Labs, 77.11 dollars",
+"target": {
+"vendor": "Stidrais Labs",
+"category": "travel",
+"amount": 77.11,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "paid bix house USD 85.66 for lunch for the client",
+"target": {
+"vendor": "Bix House",
+"category": "meals",
+"amount": 85.66,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "notebooks 44.80 euros from Huwux for the client",
+"target": {
+"vendor": "Huwux",
+"category": "supplies",
+"amount": 44.8,
+"currency": "EUR",
+"billable": true
+}
+},
+{
+"memo": "catering 65.75 pounds from redait house, rebill client",
+"target": {
+"vendor": "Redait House",
+"category": "meals",
+"amount": 65.75,
+"currency": "GBP",
+"billable": true
+}
+},
+{
+"memo": "two nights at Plor House, USD 894.11 (client project)",
+"target": {
+"vendor": "Plor House",
+"category": "lodging",
+"amount": 894.11,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "48.99 usd hotel stay sean house (client project)",
+"target": {
+"vendor": "Sean House",
+"category": "lodging",
+"amount": 48.99,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "123.05 usd desk lamp hoarn cafe",
+"target": {
+"vendor": "Hoarn Cafe",
+"category": "supplies",
+"amount": 123.05,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "airport parking at maicen house, 1100.45 eur - internal",
+"target": {
+"vendor": "Maicen House",
+"category": "travel",
+"amount": 1100.45,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "Grahest Supply lunch 61.06 pounds, ours",
+"target": {
+"vendor": "Grahest Supply",
+"category": "meals",
+"amount": 61.06,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "USD 73.68 annual licence pleast supply - bill to client",
+"target": {
+"vendor": "Pleast Supply",
+"category": "software",
+"amount": 73.68,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "paid greck house 1604.44 dollars for airport parking, ours",
+"target": {
+"vendor": "Greck House",
+"category": "travel",
+"amount": 1604.44,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "paid Troalond Inn USD 8.17 for airport parking for the client",
+"target": {
+"vendor": "Troalond Inn",
+"category": "travel",
+"amount": 8.17,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "room booking at Jest Kitchen, EUR 1611.58",
+"target": {
+"vendor": "Jest Kitchen",
+"category": "lodging",
+"amount": 1611.58,
+"currency": "EUR",
+"billable": false
+}
+},
+{
+"memo": "notebooks $5.25 from troack labs, rebill client",
+"target": {
+"vendor": "Troack Labs",
+"category": "supplies",
+"amount": 5.25,
+"currency": "USD",
+"billable": true
+}
+},
+{
+"memo": "thear cafe lunch 78.32 dollars, ours",
+"target": {
+"vendor": "Thear Cafe",
+"category": "meals",
+"amount": 78.32,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "Jeathot two nights 87.04 gbp",
+"target": {
+"vendor": "Jeathot",
+"category": "lodging",
+"amount": 87.04,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "taxi at Clirn House, 223.35 pounds (overhead)",
+"target": {
+"vendor": "Clirn House",
+"category": "travel",
+"amount": 223.35,
+"currency": "GBP",
+"billable": false
+}
+},
+{
+"memo": "1347.32 usd flight Loor",
+"target": {
+"vendor": "Loor",
+"category": "travel",
+"amount": 1347.32,
+"currency": "USD",
+"billable": false
+}
+},
+{
+"memo": "Plegoor House working lunch 558.56 gbp - bill to client",
+"target": {
+"vendor": "Plegoor House",
+"category": "meals",
+"amount": 558.56,
+"currency": "GBP",
+"billable": true
+}
+}
+]
